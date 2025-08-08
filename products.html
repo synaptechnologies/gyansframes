@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Gyan's Frames And Designs</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="products.css">
+
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-palette"></i>
+                    Gyan's Frames
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="products.html" class="active">Products</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1>Our Products</h1>
+            <ul class="breadcrumb">
+                <li><a href="index.html">Home</a></li>
+                <li>Products</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Explore Our Collection</h2>
+                <p>Discover our wide range of custom frames and personalized designs crafted with quality and creativity</p>
+            </div>
+
+            <!-- Filter and Sort Options -->
+            <div class="filter-sort-container">
+                <div class="filter-options">
+                    <button class="filter-btn active" data-filter="all">All Products</button>
+                    <button class="filter-btn" data-filter="frames">Frames</button>
+                    <button class="filter-btn" data-filter="custom">Custom Designs</button>
+                    <button class="filter-btn" data-filter="apparel">Apparel</button>
+                </div>
+                <div class="sort-options">
+                    <label for="sort">Sort by:</label>
+                    <select id="sort">
+                        <option value="default">Default</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="name">Name</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-category="frames">
+                    <div class="product-badge">Bestseller</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Table Top Frames">
+                        <div class="product-actions">
+                            <button class="action-btn view-details" data-id="1"><i class="fas fa-eye"></i></button>
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Frames</div>
+                        <h3>Table Top Frames</h3>
+                        <p>Elegant frames perfect for your desk, shelves, or side tables</p>
+                        <div class="product-price">GHC 49.99</div>
+                        <div class="product-options">
+                            <span class="size-option">Small</span>
+                            <span class="size-option">Medium</span>
+                            <span class="size-option">Large</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>4.5</span>
+                            </div>
+                            <a href="#contact" class="btn">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card" data-category="custom">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1780&q=80" alt="Phone Cover Images">
+                        <div class="product-actions">
+                            <button class="action-btn view-details" data-id="2"><i class="fas fa-eye"></i></button>
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Custom Designs</div>
+                        <h3>Phone Cover Images</h3>
+                        <p>Customize your phone with unique designs and personal photos</p>
+                        <div class="product-price">GHC 39.99</div>
+                        <div class="product-options">
+                            <span class="size-option">iPhone</span>
+                            <span class="size-option">Samsung</span>
+                            <span class="size-option">Others</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <span>4.0</span>
+                            </div>
+                            <a href="#contact" class="btn">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card" data-category="apparel">
+                    <div class="product-badge">New</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1780&q=80" alt="Custom T-Shirts">
+                        <div class="product-actions">
+                            <button class="action-btn view-details" data-id="3"><i class="fas fa-eye"></i></button>
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Apparel</div>
+                        <h3>Custom T-Shirts</h3>
+                        <p>Express yourself with our high-quality custom printed t-shirts</p>
+                        <div class="product-price">GHC 69.99</div>
+                        <div class="product-options">
+                            <span class="size-option">S</span>
+                            <span class="size-option">M</span>
+                            <span class="size-option">L</span>
+                            <span class="size-option">XL</span>
+                            <span class="size-option">XXL</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>5.0</span>
+                            </div>
+                            <a href="#contact" class="btn">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card" data-category="frames">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1593699293469-7c91f10a4f61?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1776&q=80" alt="Glass Frames">
+                        <div class="product-actions">
+                            <button class="action-btn view-details" data-id="4"><i class="fas fa-eye"></i></button>
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Frames</div>
+                        <h3>Glass Frames</h3>
+                        <p>Premium glass frames that add elegance to any space</p>
+                        <div class="product-price">GHC 89.99</div>
+                        <div class="product-options">
+                            <span class="size-option">A4</span>
+                            <span class="size-option">A3</span>
+                            <span class="size-option">A2</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>4.7</span>
+                            </div>
+                            <a href="#contact" class="btn">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card" data-category="frames">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1622634213747-5ae486e21b31?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Ring Frames">
+                        <div class="product-actions">
+                            <button class="action-btn view-details" data-id="5"><i class="fas fa-eye"></i></button>
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Frames</div>
+                        <h3>Ring Frames</h3>
+                        <p>Specialized frames designed to display rings and jewelry</p>
+                        <div class="product-price">GHC 59.99</div>
+                        <div class="product-options">
+                            <span class="size-option">Single</span>
+                            <span class="size-option">Double</span>
+                            <span class="size-option">Collection</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <span>4.2</span>
+                            </div>
+                            <a href="#contact" class="btn">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card" data-category="custom">
+                    <div class="product-badge">Popular</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Custom Designs">
+                        <div class="product-actions">
+                            <button class="action-btn view-details" data-id="6"><i class="fas fa-eye"></i></button>
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Custom Designs</div>
+                        <h3>Custom Designs</h3>
+                        <p>Personalized designs tailored to your specific requirements</p>
+                        <div class="product-price">Starting at GHC 79.99</div>
+                        <div class="product-options">
+                            <span class="size-option">Personal</span>
+                            <span class="size-option">Business</span>
+                            <span class="size-option">Gift</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                            </div>
+                            <a href="#contact" class="btn">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Detail Modal -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modalImage" src="" alt="">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalTitle">Product Title</h2>
+                    <div class="modal-price" id="modalPrice">GHC 0.00</div>
+                    <div class="modal-description" id="modalDescription">
+                        Product description goes here...
+                    </div>
+                    <div class="modal-options">
+                        <h4>Size Options</h4>
+                        <div class="size-options" id="modalSizeOptions">
+                            <!-- Size options will be populated dynamically -->
+                        </div>
+                    </div>
+                    <div class="quantity-selector">
+                        <h4>Quantity</h4>
+                        <button id="decreaseQty">-</button>
+                        <input type="number" id="quantity" value="1" min="1">
+                        <button id="increaseQty">+</button>
+                    </div>
+                    <div class="modal-actions">
+                        <a href="#contact" class="btn">Order Now</a>
+                        <button class="btn btn-outline">Add to Wishlist</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Looking for Something Custom?</h2>
+                <p>We specialize in creating personalized designs tailored to your specific needs. Contact us today to discuss your custom framing and design requirements.</p>
+                <a href="index.html#contact" class="btn">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-palette"></i>
+                    Gyan's Frames And Designs
+                </div>
+                <p class="footer-text">Quality. Creativity. Passion. Crafting memories one frame at a time.</p>
+                <div class="social-links">
+                    <a href="https://wa.me/233XXXXXXXXX" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="https://facebook.com/gyansframes" target="_blank">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://instagram.com/gyansframes" target="_blank">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://twitter.com/gyansframes" target="_blank">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Gyan's Frames And Designs. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="products.js"> </script>
+</body>
+</html>
